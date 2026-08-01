@@ -68,85 +68,259 @@
            KEYFRAME ANIMATIONS
         ============================================= */
         @keyframes fadeUp {
-            from { opacity: 0; transform: translateY(40px); }
-            to   { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
+
         @keyframes fadeIn {
-            from { opacity: 0; }
-            to   { opacity: 1; }
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
         }
+
         @keyframes gradientShift {
-            0%   { background-position: 0% 50%; }
-            50%  { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
         }
+
         @keyframes shimmer {
-            0%   { background-position: -200% center; }
-            100% { background-position: 200% center; }
+            0% {
+                background-position: -200% center;
+            }
+
+            100% {
+                background-position: 200% center;
+            }
         }
+
         @keyframes pulse-glow {
-            0%, 100% { box-shadow: 0 0 0 0 var(--accent-glow); }
-            50%       { box-shadow: 0 0 18px 6px var(--accent-glow); }
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 var(--accent-glow);
+            }
+
+            50% {
+                box-shadow: 0 0 18px 6px var(--accent-glow);
+            }
         }
+
         @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50%       { transform: translateY(-8px); }
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-8px);
+            }
         }
+
         @keyframes borderGlow {
-            0%, 100% { border-color: var(--border-light); }
-            50%       { border-color: var(--accent); }
+
+            0%,
+            100% {
+                border-color: var(--border-light);
+            }
+
+            50% {
+                border-color: var(--accent);
+            }
         }
+
         @keyframes wordReveal {
-            from { opacity: 0; transform: translateY(60%) rotateX(-20deg); }
-            to   { opacity: 1; transform: translateY(0) rotateX(0deg); }
+            from {
+                opacity: 0;
+                transform: translateY(60%) rotateX(-20deg);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) rotateX(0deg);
+            }
         }
+
         @keyframes particleFloat1 {
-            0%   { transform: translate(0,0) scale(1); opacity: 0.4; }
-            33%  { transform: translate(12px,-18px) scale(1.15); opacity: 0.6; }
-            66%  { transform: translate(-8px,-32px) scale(0.9); opacity: 0.3; }
-            100% { transform: translate(0,0) scale(1); opacity: 0.4; }
+            0% {
+                transform: translate(0, 0) scale(1);
+                opacity: 0.4;
+            }
+
+            33% {
+                transform: translate(12px, -18px) scale(1.15);
+                opacity: 0.6;
+            }
+
+            66% {
+                transform: translate(-8px, -32px) scale(0.9);
+                opacity: 0.3;
+            }
+
+            100% {
+                transform: translate(0, 0) scale(1);
+                opacity: 0.4;
+            }
         }
+
         @keyframes particleFloat2 {
-            0%   { transform: translate(0,0) scale(1); opacity: 0.3; }
-            40%  { transform: translate(-15px,-22px) scale(1.2); opacity: 0.5; }
-            80%  { transform: translate(10px,-40px) scale(0.85); opacity: 0.2; }
-            100% { transform: translate(0,0) scale(1); opacity: 0.3; }
+            0% {
+                transform: translate(0, 0) scale(1);
+                opacity: 0.3;
+            }
+
+            40% {
+                transform: translate(-15px, -22px) scale(1.2);
+                opacity: 0.5;
+            }
+
+            80% {
+                transform: translate(10px, -40px) scale(0.85);
+                opacity: 0.2;
+            }
+
+            100% {
+                transform: translate(0, 0) scale(1);
+                opacity: 0.3;
+            }
         }
+
         @keyframes particleFloat3 {
-            0%   { transform: translate(0,0); opacity: 0.5; }
-            50%  { transform: translate(20px,-15px); opacity: 0.2; }
-            100% { transform: translate(0,0); opacity: 0.5; }
+            0% {
+                transform: translate(0, 0);
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: translate(20px, -15px);
+                opacity: 0.2;
+            }
+
+            100% {
+                transform: translate(0, 0);
+                opacity: 0.5;
+            }
         }
+
         /* ---- 3D FLOATING (continuous) ---- */
         @keyframes float3D {
-            0%   { transform: perspective(800px) translateY(0px) rotateX(0deg) rotateY(0deg); }
-            25%  { transform: perspective(800px) translateY(-14px) rotateX(3deg) rotateY(-2deg); }
-            50%  { transform: perspective(800px) translateY(-8px)  rotateX(-2deg) rotateY(3deg); }
-            75%  { transform: perspective(800px) translateY(-18px) rotateX(2deg) rotateY(1deg); }
-            100% { transform: perspective(800px) translateY(0px) rotateX(0deg) rotateY(0deg); }
+            0% {
+                transform: perspective(800px) translateY(0px) rotateX(0deg) rotateY(0deg);
+            }
+
+            25% {
+                transform: perspective(800px) translateY(-14px) rotateX(3deg) rotateY(-2deg);
+            }
+
+            50% {
+                transform: perspective(800px) translateY(-8px) rotateX(-2deg) rotateY(3deg);
+            }
+
+            75% {
+                transform: perspective(800px) translateY(-18px) rotateX(2deg) rotateY(1deg);
+            }
+
+            100% {
+                transform: perspective(800px) translateY(0px) rotateX(0deg) rotateY(0deg);
+            }
         }
+
         @keyframes breathe {
-            0%,100% { transform: scale(1)    rotateZ(0deg); box-shadow: 0 10px 40px rgba(0,0,0,0.3); }
-            50%     { transform: scale(1.025) rotateZ(0.4deg); box-shadow: 0 30px 80px rgba(0,0,0,0.5); }
+
+            0%,
+            100% {
+                transform: scale(1) rotateZ(0deg);
+                box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            }
+
+            50% {
+                transform: scale(1.025) rotateZ(0.4deg);
+                box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+            }
         }
+
         @keyframes imageFloat {
-            0%   { transform: perspective(1000px) translateY(0px)   rotateX(2deg) rotateY(-3deg); box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
-            33%  { transform: perspective(1000px) translateY(-16px) rotateX(-1deg) rotateY(4deg);  box-shadow: 0 40px 90px rgba(0,0,0,0.6); }
-            66%  { transform: perspective(1000px) translateY(-8px)  rotateX(3deg) rotateY(-1deg); box-shadow: 0 30px 70px rgba(0,0,0,0.5); }
-            100% { transform: perspective(1000px) translateY(0px)   rotateX(2deg) rotateY(-3deg); box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+            0% {
+                transform: perspective(1000px) translateY(0px) rotateX(2deg) rotateY(-3deg);
+                box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            }
+
+            33% {
+                transform: perspective(1000px) translateY(-16px) rotateX(-1deg) rotateY(4deg);
+                box-shadow: 0 40px 90px rgba(0, 0, 0, 0.6);
+            }
+
+            66% {
+                transform: perspective(1000px) translateY(-8px) rotateX(3deg) rotateY(-1deg);
+                box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+            }
+
+            100% {
+                transform: perspective(1000px) translateY(0px) rotateX(2deg) rotateY(-3deg);
+                box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            }
         }
+
         @keyframes cardFloat {
-            0%,100% { transform: perspective(900px) translateY(0px)   rotateX(0deg); }
-            50%     { transform: perspective(900px) translateY(-10px) rotateX(3deg); }
+
+            0%,
+            100% {
+                transform: perspective(900px) translateY(0px) rotateX(0deg);
+            }
+
+            50% {
+                transform: perspective(900px) translateY(-10px) rotateX(3deg);
+            }
         }
+
         @keyframes statBounce {
-            0%   { opacity: 0; transform: translateY(30px) scale(0.8); }
-            60%  { transform: translateY(-6px) scale(1.05); }
-            100% { opacity: 1; transform: translateY(0) scale(1); }
+            0% {
+                opacity: 0;
+                transform: translateY(30px) scale(0.8);
+            }
+
+            60% {
+                transform: translateY(-6px) scale(1.05);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
         }
+
         @keyframes heroDepth {
-            0%,100% { letter-spacing: 0.02em; text-shadow: 0 10px 40px rgba(0,0,0,0.5); }
-            50%     { letter-spacing: 0.04em; text-shadow: 0 20px 60px rgba(0,0,0,0.7), 0 0 80px var(--accent-glow); }
+
+            0%,
+            100% {
+                letter-spacing: 0.02em;
+                text-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+            }
+
+            50% {
+                letter-spacing: 0.04em;
+                text-shadow: 0 20px 60px rgba(0, 0, 0, 0.7), 0 0 80px var(--accent-glow);
+            }
         }
 
         /* =============================================
@@ -157,6 +331,7 @@
             transform: translateY(40px);
             transition: opacity 0.7s ease, transform 0.7s ease;
         }
+
         .reveal.visible {
             opacity: 1;
             transform: translateY(0);
@@ -271,6 +446,7 @@
             position: relative;
             overflow: hidden;
         }
+
         .btn::after {
             content: '';
             position: absolute;
@@ -280,16 +456,19 @@
             opacity: 0;
             transition: opacity 0.3s ease;
         }
+
         .btn:hover {
             border-color: var(--accent);
             color: var(--accent);
             transform: translateY(-3px);
             box-shadow: 0 8px 24px var(--accent-glow);
         }
+
         .btn:hover::after {
             opacity: 1;
             animation: shimmer 0.7s linear;
         }
+
         /* Remove broken orphan rules */
 
         /* =============================================
@@ -434,19 +613,84 @@
             pointer-events: none;
             z-index: 0;
         }
+
         .hero-particle {
             position: absolute;
             border-radius: 50%;
             background: var(--accent);
         }
-        .hero-particle:nth-child(1)  { width:4px;height:4px;top:22%;left:18%;opacity:.35;animation:particleFloat1 8s ease-in-out infinite; }
-        .hero-particle:nth-child(2)  { width:3px;height:3px;top:60%;left:75%;opacity:.25;animation:particleFloat2 11s ease-in-out infinite 1s; }
-        .hero-particle:nth-child(3)  { width:5px;height:5px;top:38%;left:85%;opacity:.3;animation:particleFloat3 9s ease-in-out infinite 2s; }
-        .hero-particle:nth-child(4)  { width:2px;height:2px;top:72%;left:30%;opacity:.4;animation:particleFloat1 12s ease-in-out infinite 3s; }
-        .hero-particle:nth-child(5)  { width:3px;height:3px;top:15%;left:60%;opacity:.2;animation:particleFloat2 10s ease-in-out infinite 0.5s; }
-        .hero-particle:nth-child(6)  { width:6px;height:6px;top:80%;left:55%;opacity:.15;animation:particleFloat3 14s ease-in-out infinite 4s; }
-        .hero-particle:nth-child(7)  { width:2px;height:2px;top:45%;left:10%;opacity:.3;animation:particleFloat1 9.5s ease-in-out infinite 1.5s; }
-        .hero-particle:nth-child(8)  { width:4px;height:4px;top:88%;left:88%;opacity:.2;animation:particleFloat2 13s ease-in-out infinite 2.5s; }
+
+        .hero-particle:nth-child(1) {
+            width: 4px;
+            height: 4px;
+            top: 22%;
+            left: 18%;
+            opacity: .35;
+            animation: particleFloat1 8s ease-in-out infinite;
+        }
+
+        .hero-particle:nth-child(2) {
+            width: 3px;
+            height: 3px;
+            top: 60%;
+            left: 75%;
+            opacity: .25;
+            animation: particleFloat2 11s ease-in-out infinite 1s;
+        }
+
+        .hero-particle:nth-child(3) {
+            width: 5px;
+            height: 5px;
+            top: 38%;
+            left: 85%;
+            opacity: .3;
+            animation: particleFloat3 9s ease-in-out infinite 2s;
+        }
+
+        .hero-particle:nth-child(4) {
+            width: 2px;
+            height: 2px;
+            top: 72%;
+            left: 30%;
+            opacity: .4;
+            animation: particleFloat1 12s ease-in-out infinite 3s;
+        }
+
+        .hero-particle:nth-child(5) {
+            width: 3px;
+            height: 3px;
+            top: 15%;
+            left: 60%;
+            opacity: .2;
+            animation: particleFloat2 10s ease-in-out infinite 0.5s;
+        }
+
+        .hero-particle:nth-child(6) {
+            width: 6px;
+            height: 6px;
+            top: 80%;
+            left: 55%;
+            opacity: .15;
+            animation: particleFloat3 14s ease-in-out infinite 4s;
+        }
+
+        .hero-particle:nth-child(7) {
+            width: 2px;
+            height: 2px;
+            top: 45%;
+            left: 10%;
+            opacity: .3;
+            animation: particleFloat1 9.5s ease-in-out infinite 1.5s;
+        }
+
+        .hero-particle:nth-child(8) {
+            width: 4px;
+            height: 4px;
+            top: 88%;
+            left: 88%;
+            opacity: .2;
+            animation: particleFloat2 13s ease-in-out infinite 2.5s;
+        }
 
         /* =============================================
            HERO WORD REVEAL
@@ -455,11 +699,12 @@
             overflow: hidden;
             perspective: 600px;
         }
+
         .hero-title .word {
             display: inline-block;
             opacity: 0;
             transform: translateY(60%) rotateX(-20deg);
-            animation: wordReveal 0.8s cubic-bezier(0.16,1,0.3,1) both;
+            animation: wordReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
         }
 
         /* =============================================
@@ -469,15 +714,17 @@
             transform-style: preserve-3d;
             will-change: transform;
         }
+
         .tilt-card .tilt-shine {
             position: absolute;
             inset: 0;
             border-radius: inherit;
-            background: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.12), transparent 70%);
+            background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.12), transparent 70%);
             pointer-events: none;
             opacity: 0;
             transition: opacity 0.3s ease;
         }
+
         .tilt-card:hover .tilt-shine {
             opacity: 1;
         }
@@ -493,16 +740,29 @@
            PREFERS REDUCED MOTION
         ============================================= */
         @media (prefers-reduced-motion: reduce) {
-            *, *::before, *::after {
+
+            *,
+            *::before,
+            *::after {
                 animation-duration: 0.01ms !important;
                 animation-iteration-count: 1 !important;
                 transition-duration: 0.01ms !important;
             }
-            .hero-particle { display: none; }
-            .reveal { opacity: 1 !important; transform: none !important; }
+
+            .hero-particle {
+                display: none;
+            }
+
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important;
+            }
         }
+
         @media (max-width: 768px) {
-            .hero-particle { display: none; }
+            .hero-particle {
+                display: none;
+            }
         }
 
         /* =============================================
@@ -526,10 +786,12 @@
             transform-style: preserve-3d;
             will-change: transform;
         }
+
         /* wrapping frame glow effect */
         .about-image {
             position: relative;
         }
+
         .about-image::after {
             content: '';
             position: absolute;
@@ -554,9 +816,10 @@
             padding-top: 40px;
             border-top: 1px solid var(--border-light);
         }
+
         /* stat numbers animate on scroll */
         .stat-number.animated {
-            animation: statBounce 0.7s cubic-bezier(0.34,1.56,0.64,1) both;
+            animation: statBounce 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both;
         }
 
         .stat-number {
@@ -662,20 +925,25 @@
 
             scroll-snap-align: start;
         }
+
         .exp-card::before {
             content: '';
             position: absolute;
-            top: 0; left: 0; right: 0;
+            top: 0;
+            left: 0;
+            right: 0;
             height: 2px;
             background: linear-gradient(90deg, transparent, var(--accent), transparent);
             opacity: 0;
             transition: opacity 0.4s ease;
         }
+
         .exp-card:hover {
             border-color: var(--accent);
-            box-shadow: 0 8px 32px var(--accent-glow), 0 2px 8px rgba(0,0,0,0.3);
+            box-shadow: 0 8px 32px var(--accent-glow), 0 2px 8px rgba(0, 0, 0, 0.3);
             transform: translateY(-6px) rotateX(2deg);
         }
+
         .exp-card:hover::before {
             opacity: 1;
         }
@@ -744,7 +1012,7 @@
         .skills-group {
             margin-bottom: 50px;
         }
-        
+
         .skills-group:last-child {
             margin-bottom: 0;
         }
@@ -788,10 +1056,13 @@
             transform-style: preserve-3d;
             transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease, background-color 0.3s ease;
         }
+
         .skill-item::before {
             content: '';
             position: absolute;
-            top: 0; left: 0; right: 0;
+            top: 0;
+            left: 0;
+            right: 0;
             height: 2px;
             background: linear-gradient(90deg, transparent, var(--accent), transparent);
             opacity: 0;
@@ -803,6 +1074,7 @@
             box-shadow: 0 8px 32px var(--accent-glow);
             transform: translateY(-6px) rotateX(2deg);
         }
+
         .skill-item:hover::before {
             opacity: 1;
         }
@@ -878,10 +1150,19 @@
             perspective: 800px;
             will-change: transform;
         }
+
         /* Each card floats at different phase */
-        .portfolio-card:nth-child(1) { animation: cardFloat 5s  1.0s ease-in-out infinite; }
-        .portfolio-card:nth-child(2) { animation: cardFloat 5.5s 0.0s ease-in-out infinite; }
-        .portfolio-card:nth-child(3) { animation: cardFloat 6s  2.0s ease-in-out infinite; }
+        .portfolio-card:nth-child(1) {
+            animation: cardFloat 5s 1.0s ease-in-out infinite;
+        }
+
+        .portfolio-card:nth-child(2) {
+            animation: cardFloat 5.5s 0.0s ease-in-out infinite;
+        }
+
+        .portfolio-card:nth-child(3) {
+            animation: cardFloat 6s 2.0s ease-in-out infinite;
+        }
 
         .portfolio-img-wrap {
             border-radius: 8px;
@@ -957,6 +1238,7 @@
             position: relative;
             overflow: hidden;
         }
+
         .view-more-btn::before {
             content: '';
             position: absolute;
@@ -966,12 +1248,14 @@
             opacity: 0;
             transition: opacity 0.3s ease;
         }
+
         .view-more-btn:hover {
             border-color: var(--accent);
             color: var(--accent);
             box-shadow: 0 0 20px var(--accent-glow);
             transform: translateY(-2px);
         }
+
         .view-more-btn:hover::before {
             opacity: 1;
         }
@@ -1005,10 +1289,13 @@
             position: relative;
             overflow: hidden;
         }
+
         .contact-card::before {
             content: '';
             position: absolute;
-            top: 0; left: 10%; right: 10%;
+            top: 0;
+            left: 10%;
+            right: 10%;
             height: 1px;
             background: linear-gradient(90deg, transparent, var(--accent), transparent);
         }
@@ -1021,7 +1308,7 @@
             padding: 0 30px;
             border-right: 1px solid var(--border-light);
         }
-        
+
         .contact-info-item:last-child {
             border-right: none;
         }
@@ -1072,6 +1359,7 @@
                 gap: 40px;
                 padding: 40px 20px;
             }
+
             .contact-info-item {
                 border-right: none;
                 padding: 0;
@@ -1111,8 +1399,11 @@
         ============================================= */
         .video-modal {
             position: fixed;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: rgba(0,0,0,0.9);
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.9);
             z-index: 9999;
             display: flex;
             align-items: center;
@@ -1122,10 +1413,12 @@
             transition: opacity 0.3s ease, visibility 0.3s ease;
             backdrop-filter: blur(10px);
         }
+
         .video-modal.active {
             opacity: 1;
             visibility: visible;
         }
+
         .video-modal-content {
             width: 100%;
             aspect-ratio: 16/9;
@@ -1134,12 +1427,14 @@
             overflow: hidden;
             transform: scale(0.9);
             transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-            box-shadow: 0 25px 50px rgba(0,0,0,0.5), 0 0 40px var(--accent-glow);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), 0 0 40px var(--accent-glow);
             border: 1px solid var(--border-light);
         }
+
         .video-modal.active .video-modal-content {
             transform: scale(1);
         }
+
         .video-modal video {
             width: 100%;
             height: 100%;
@@ -1147,6 +1442,7 @@
             background: #000;
             outline: none;
         }
+
         .video-modal-close {
             position: absolute;
             top: -45px;
@@ -1156,6 +1452,7 @@
             cursor: pointer;
             transition: color 0.3s ease, transform 0.3s ease;
         }
+
         .video-modal-close:hover {
             color: var(--accent);
             transform: scale(1.1);
@@ -1259,9 +1556,10 @@
                 Mỗi video đều mang một câu chuyện riêng. Nghệ thuật sắc bén và kỹ thuật dựng phim
                 tối giản để tạo ra những khung hình có câu chuyện
             </p>
-            <div class="hero-cta-group" style="display: flex; gap: 15px; justify-content: center;">
+            <div class="hero-cta-group" style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
                 <a href="#projects" class="btn magnetic">Xem Dự Án</a>
                 <a href="#contact" class="btn magnetic">Liên Hệ</a>
+                <button id="heroPortfolioBtn" class="btn magnetic">Portfolio</button>
             </div>
         </div>
     </section>
@@ -1390,6 +1688,8 @@
                         <p class="exp-desc">Thực hiện quay phim, dựng video, sáng tạo nội dung.</p>
                     </div>
                 </div>
+                <button class="carousel-btn carousel-next" aria-label="Next"><i
+                        class="fa-solid fa-chevron-right"></i></button>
             </div>
         </div>
     </section>
@@ -1398,84 +1698,153 @@
     <section id="skills" class="section-padding">
         <div class="container">
             <h2 class="section-title reveal">SKILLS</h2>
-            <div class="section-subtitle reveal">Công cụ &amp; Chuyên môn</div>
+            <div class="section-subtitle reveal">Chuyên môn &amp; Công cụ</div>
+
+            <!-- CHUYÊN MÔN -->
             <div class="skills-group reveal">
-                <h3 class="skill-category-title">CORE PRODUCTION</h3>
+                <h3 class="skill-category-title">CHUYÊN MÔN (EXPERTISE)</h3>
                 <div class="skills-grid">
-                    <div class="skill-item tilt-card reveal"><div class="tilt-shine"></div>
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
                         <div class="skill-header">
-                            <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/premierepro/premierepro-original.svg" alt="Premiere Pro"></div>
-                            <div class="skill-name">PREMIERE PRO</div>
-                        </div>
-                        <div class="skill-desc">Dựng phim & hậu kỳ chính</div>
-                    </div>
-                </div>
-            </div>
-            <div class="skills-group reveal">
-                <h3 class="skill-category-title">DESIGN &amp; VISUAL</h3>
-                <div class="skills-grid">
-                    <div class="skill-item tilt-card reveal"><div class="tilt-shine"></div>
-                        <div class="skill-header">
-                            <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" alt="Photoshop"></div>
-                            <div class="skill-name">PHOTOSHOP</div>
+                            <div class="skill-logo"><i class="fa-solid fa-clapperboard"></i></div>
+                            <div class="skill-name">MASTER EDITING</div>
                         </div>
                         <div class="skill-divider"></div>
-                        <div class="skill-desc">Chỉnh sửa & xử lý hình ảnh</div>
+                        <div class="skill-desc">Thành thạo tư duy nhịp điệu (pacing) và nghệ thuật kể chuyện. Lồng ghép
+                            kỹ thuật dựng phim điện ảnh vào nội dung số để dẫn dắt cảm xúc người xem.</div>
                     </div>
-                    <div class="skill-item tilt-card reveal"><div class="tilt-shine"></div>
+
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
                         <div class="skill-header">
-                            <div class="skill-logo">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg" alt="Illustrator">
-                            </div>
-                            <div class="skill-name">ILLUSTRATOR</div>
+                            <div class="skill-logo"><i class="fa-solid fa-video"></i></div>
+                            <div class="skill-name">FILMING & SETUP</div>
                         </div>
                         <div class="skill-divider"></div>
-                        <div class="skill-desc">Thiết kế đồ họa vector</div>
+                        <div class="skill-desc">Am hiểu chuyên sâu thiết bị quay, xử lý ánh sáng (lighting) và setup bối
+                            cảnh. Đảm bảo visual luôn đạt chuẩn chuyên nghiệp và điện ảnh trong mọi không gian.</div>
+                    </div>
+
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
+                        <div class="skill-header">
+                            <div class="skill-logo"><i class="fa-solid fa-camera-retro"></i></div>
+                            <div class="skill-name">LIFESTYLE CONTENT</div>
+                        </div>
+                        <div class="skill-divider"></div>
+                        <div class="skill-desc">Thế mạnh cốt lõi sản xuất video Lifestyle. Nhạy bén trong việc nắm bắt
+                            khoảnh khắc, truyền tải phong cách sống tự nhiên, hiện đại và đầy cảm hứng.</div>
                     </div>
                 </div>
             </div>
 
+            <!-- CÔNG CỤ -->
             <div class="skills-group reveal">
-                <h3 class="skill-category-title">AUDIO</h3>
+                <h3 class="skill-category-title">CÔNG CỤ (TOOLS) - VIDEO & AUDIO</h3>
                 <div class="skills-grid">
-                    <div class="skill-item tilt-card reveal"><div class="tilt-shine"></div>
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
+                        <div class="skill-header">
+                            <div class="skill-logo"><img
+                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/premierepro/premierepro-original.svg"
+                                    alt="Premiere Pro"></div>
+                            <div class="skill-name">PREMIERE PRO</div>
+                        </div>
+                        <div class="skill-divider"></div>
+                        <div class="skill-desc">Dựng phim & hậu kỳ chính, xử lý mượt mà các dự án quy mô lớn.</div>
+                    </div>
+
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
                         <div class="skill-header">
                             <div class="skill-logo">
-                                <!-- Chờ bổ sung file SVG chính thức của Audition -->
-                                <i class="fa-solid fa-headphones"></i>
+                                <img src="https://cdn.worldvectorlogo.com/logos/capcut-1.svg" alt="CapCut"
+                                    style="width: 26px; object-fit: contain; filter: grayscale(20%);">
                             </div>
+                            <div class="skill-name">CAPCUT</div>
+                        </div>
+                        <div class="skill-divider"></div>
+                        <div class="skill-desc">Sử dụng thành thạo để tối ưu nội dung đa nền tảng. Nắm bắt trend nhạy
+                            bén và triển khai hiệu ứng video tốc độ cao.</div>
+                    </div>
+
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
+                        <div class="skill-header">
+                            <div class="skill-logo"><i class="fa-solid fa-headphones"></i></div>
                             <div class="skill-name">AUDITION</div>
                         </div>
                         <div class="skill-divider"></div>
-                        <div class="skill-desc">Xử lý & hậu kỳ âm thanh</div>
+                        <div class="skill-desc">Xử lý, làm sạch & mix âm thanh chuyên nghiệp cho video.</div>
                     </div>
                 </div>
             </div>
 
             <div class="skills-group reveal">
-                <h3 class="skill-category-title">AI GENERATIVE</h3>
+                <h3 class="skill-category-title">CÔNG CỤ - DESIGN & VISUAL</h3>
                 <div class="skills-grid">
-                    <div class="skill-item tilt-card reveal"><div class="tilt-shine"></div>
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
                         <div class="skill-header">
-                            <div class="skill-logo">
-                                <!-- Chờ bổ sung file SVG chính thức của Flow AI -->
-                                <i class="fa-solid fa-robot"></i>
-                            </div>
+                            <div class="skill-logo"><img
+                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg"
+                                    alt="Photoshop"></div>
+                            <div class="skill-name">PHOTOSHOP</div>
+                        </div>
+                        <div class="skill-divider"></div>
+                        <div class="skill-desc">Chỉnh sửa hình ảnh, thiết kế thumbnail, poster và storyboard.</div>
+                    </div>
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
+                        <div class="skill-header">
+                            <div class="skill-logo"><img
+                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg"
+                                    alt="Illustrator"></div>
+                            <div class="skill-name">ILLUSTRATOR</div>
+                        </div>
+                        <div class="skill-divider"></div>
+                        <div class="skill-desc">Thiết kế đồ họa vector, typography và các asset hỗ trợ cho video.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-group reveal">
+                <h3 class="skill-category-title">CÔNG CỤ - AI GENERATIVE</h3>
+                <div class="skills-grid">
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
+                        <div class="skill-header">
+                            <div class="skill-logo"><i class="fa-solid fa-robot"></i></div>
                             <div class="skill-name">FLOW AI</div>
                         </div>
                         <div class="skill-divider"></div>
-                        <div class="skill-desc">Tạo sinh video bằng AI</div>
+                        <div class="skill-desc">Ứng dụng tạo sinh video bằng AI, mở rộng giới hạn sáng tạo hình ảnh.
+                        </div>
                     </div>
-                    <div class="skill-item tilt-card reveal"><div class="tilt-shine"></div>
+
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
                         <div class="skill-header">
-                            <div class="skill-logo">
-                                <!-- Chờ bổ sung file SVG chính thức của Seedance -->
-                                <i class="fa-solid fa-wand-magic-sparkles"></i>
-                            </div>
+                            <div class="skill-logo"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
                             <div class="skill-name">SEEDANCE</div>
                         </div>
                         <div class="skill-divider"></div>
-                        <div class="skill-desc">Tạo sinh video bằng AI</div>
+                        <div class="skill-desc">Kiến tạo các chuyển động và visual độc đáo bằng sức mạnh AI.</div>
+                    </div>
+
+                    <div class="skill-item tilt-card reveal">
+                        <div class="tilt-shine"></div>
+                        <div class="skill-header">
+                            <div class="skill-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg"
+                                    alt="ChatGPT" style="width: 24px; filter: grayscale(100%) brightness(200%);">
+                            </div>
+                            <div class="skill-name">CHATGPT</div>
+                        </div>
+                        <div class="skill-divider"></div>
+                        <div class="skill-desc">Thành thạo Prompt Engineering. Tối ưu hóa kịch bản, ý tưởng nội dung và
+                            chuẩn hóa quy trình sản xuất hiệu quả.</div>
                     </div>
                 </div>
             </div>
@@ -1516,7 +1885,7 @@
                     <h3 class="portfolio-title">Ma lon</h3>
                 </a>
             </div>
-            
+
             <div class="view-more-container reveal">
                 <button id="openVideoBtn" class="view-more-btn magnetic" aria-label="Xem thêm Portfolio Video">
                     <span>XEM THÊM</span>
@@ -1530,7 +1899,8 @@
     <section id="contact" class="section-padding">
         <div class="container">
             <h2 class="section-title text-center reveal" style="text-align: center;">CONTACT</h2>
-            <p class="reveal" style="text-align: center; max-width: 500px; margin: 0 auto 40px; color: var(--text-secondary); line-height: 1.7;">
+            <p class="reveal"
+                style="text-align: center; max-width: 500px; margin: 0 auto 40px; color: var(--text-secondary); line-height: 1.7;">
                 Tôi luôn sẵn sàng lắng nghe những ý tưởng mới từ bạn. Hãy để lại thông tin hoặc liên hệ trực
                 tiếp với tôi qua các kênh dưới đây.
             </p>
@@ -1705,7 +2075,7 @@
 
         themeToggle.addEventListener('click', () => {
             root.classList.toggle('light-mode');
-            
+
             if (root.classList.contains('light-mode')) {
                 themeIcon.classList.replace('fa-sun', 'fa-moon');
                 localStorage.setItem('theme', 'light');
@@ -1774,13 +2144,13 @@
                 const cy = rect.top + rect.height / 2;
                 const dx = (e.clientX - cx) / (rect.width / 2);
                 const dy = (e.clientY - cy) / (rect.height / 2);
-                const rotY =  dx * MAX_TILT;
+                const rotY = dx * MAX_TILT;
                 const rotX = -dy * MAX_TILT;
                 card.style.transform = `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-6px)`;
                 // move shine highlight
                 const shine = card.querySelector('.tilt-shine');
                 if (shine) {
-                    shine.style.background = `radial-gradient(circle at ${50 + dx*30}% ${50 + dy*30}%, rgba(255,255,255,0.14), transparent 70%)`;
+                    shine.style.background = `radial-gradient(circle at ${50 + dx * 30}% ${50 + dy * 30}%, rgba(255,255,255,0.14), transparent 70%)`;
                     shine.style.opacity = '1';
                 }
             });
@@ -1812,10 +2182,10 @@
         // Respect prefers-reduced-motion
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
             document.querySelectorAll('.tilt-card').forEach(c => {
-                c.removeEventListener('mousemove', () => {});
+                c.removeEventListener('mousemove', () => { });
             });
             document.querySelectorAll('.magnetic').forEach(b => {
-                b.removeEventListener('mousemove', () => {});
+                b.removeEventListener('mousemove', () => { });
             });
         }
 
@@ -1879,15 +2249,19 @@
         // ================================================
         const videoModal = document.getElementById('videoModal');
         const openVideoBtn = document.getElementById('openVideoBtn');
+        const heroPortfolioBtn = document.getElementById('heroPortfolioBtn');
         const closeVideoBtn = document.getElementById('closeVideoBtn');
         const portfolioVideo = document.getElementById('portfolioVideo');
 
-        if (openVideoBtn && videoModal && closeVideoBtn && portfolioVideo) {
-            openVideoBtn.addEventListener('click', (e) => {
-                e.preventDefault();
+        if (videoModal && closeVideoBtn && portfolioVideo) {
+            const openModal = (e) => {
+                if (e) e.preventDefault();
                 videoModal.classList.add('active');
                 portfolioVideo.play();
-            });
+            };
+
+            if (openVideoBtn) openVideoBtn.addEventListener('click', openModal);
+            if (heroPortfolioBtn) heroPortfolioBtn.addEventListener('click', openModal);
 
             const closeModal = () => {
                 videoModal.classList.remove('active');
